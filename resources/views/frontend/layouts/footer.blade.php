@@ -176,6 +176,12 @@
                             class="break-all text-sm font-bold text-brand-950 transition-colors hover:text-brand-600">
                             info@csia.edu.au
                         </a>
+                         <a href="tel:+61431043500"
+                            class="mt-1 inline-flex items-center gap-2 text-sm font-bold text-brand-600 transition-colors hover:text-brand-800">
+
+                            <iconify-icon icon="lucide:phone" class="text-sm"></iconify-icon>
+                           +61 431 043 500
+                        </a>
                         
 
                     </div>

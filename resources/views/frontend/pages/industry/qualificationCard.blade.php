@@ -40,13 +40,13 @@
 
         {{-- CARD CONTENT --}}
         <div class="space-y-3 p-6">
-            <h3 class="line-clamp-2 text-lg font-bold tracking-tight text-slate-900 transition-colors duration-200 group-hover:text-[#3f8919]">
+            <h3 class="text-lg font-bold tracking-tight text-slate-900 transition-colors duration-200 line-clamp-1 group-hover:text-[#3f8919]">
                 <a href="{{ route('qualification.show', ['qualificationSlug' => $course['slug']]) }}">
                     {{ $course['name'] ?? 'Untitled Qualification' }}
                 </a>
             </h3>
 
-            <p class="line-clamp-2 text-xs leading-relaxed text-slate-600 sm:text-sm">
+            <p class="line-clamp-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                 {{ $course['hero_description']
                     ?? $course['short_description']
                     ?? 'Gain industry-standard technical competencies and certified RPL pathways.' }}

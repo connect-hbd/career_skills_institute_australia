@@ -130,7 +130,7 @@
 
 
                                 {{-- Qualification Name --}}
-                                <h3 class="mt-2 line-clamp-2 text-base font-extrabold leading-snug text-slate-900 transition-colors group-hover:text-brand-600">
+                                <h3 class="mt-2 line-clamp-1 text-base font-extrabold leading-snug text-slate-900 transition-colors group-hover:text-brand-600">
 
                                     {{ $qualification['name'] }}
 
@@ -140,7 +140,7 @@
                                 {{-- Description --}}
                                 @if(filled($qualification['short_description']))
 
-                                    <p class="mt-3 line-clamp-3 text-xs leading-6 text-slate-500">
+                                    <p class="mt-3 line-clamp-2 text-xs leading-4 text-slate-500">
                                         {{ $qualification['short_description'] }}
                                     </p>
 
@@ -148,7 +148,7 @@
 
 
                                 {{-- Footer --}}
-                                <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 mt-5">
+                                <div class="flex items-center justify-between border-t border-slate-100 pt-4 mt-5">
 
                                     <span class="text-xs font-bold text-brand-700">
                                         View Details
@@ -232,19 +232,19 @@
 
                                 @endif
 
-                                <h3 class="mt-2 line-clamp-2 text-base font-extrabold leading-snug text-slate-900">
+                                <h3 class="mt-2 line-clamp-1 text-base font-extrabold leading-snug text-slate-900">
                                     {{ $qualification['name'] }}
                                 </h3>
 
                                 @if(filled($qualification['short_description']))
 
-                                    <p class="mt-3 line-clamp-3 text-xs leading-6 text-slate-500">
+                                    <p class="mt-3 line-clamp-2 text-xs leading-6 text-slate-500">
                                         {{ $qualification['short_description'] }}
                                     </p>
 
                                 @endif
 
-                                <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 mt-5">
+                                <div class="flex items-center justify-between border-t border-slate-100 pt-4 mt-5">
 
                                     <span class="text-xs font-bold text-brand-700">
                                         View Details

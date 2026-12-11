@@ -46,7 +46,7 @@
                 </div>
 
                 {{-- Action CTA Button --}}
-                <a href="#eligibility-form"
+                <a href="{{route('eligibility')}}"
                    class="group inline-flex w-full shrink-0 items-center justify-center gap-2.5 rounded-xl bg-secondary-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-secondary-500/25 transition-all duration-300
                           hover:scale-[1.02] hover:bg-secondary-400 hover:shadow-secondary-500/40 active:scale-95
                           sm:w-auto sm:gap-3 sm:rounded-2xl sm:px-8 sm:py-4">

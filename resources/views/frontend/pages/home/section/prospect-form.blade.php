@@ -143,7 +143,7 @@
                     <label for="phone" class="text-[10px] font-bold uppercase tracking-wider text-slate-200">
                        Phone Number *
                     </label>
-                    <input id="phone" type="number" required placeholder="0434 299 291"
+                    <input id="phone" type="number" required placeholder="+61 431 xxx xxx"
                         class="h-11 w-full rounded-xl border border-white/10 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 outline-none transition-all duration-200 focus:border-secondary-400 focus:ring-4 focus:ring-secondary-400/15 sm:h-12" />
                 </div>
 

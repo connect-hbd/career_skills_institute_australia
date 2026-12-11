@@ -92,7 +92,7 @@
                                     </p>
 
                                     <p class="mt-1 text-sm text-slate-500">
-                                        0434 299 291
+                                        +61 431 043 500
                                     </p>
                                 </div>
                             </div>

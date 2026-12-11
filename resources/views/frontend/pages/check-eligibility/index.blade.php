@@ -125,7 +125,7 @@
                         </label>
                         <input type="tel" x-model="formData.phone" autocomplete="tel"
                             class="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-medium text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/10"
-                            placeholder="0400 000 000">
+                            placeholder="+61 431 xxx xxx">
                         <template x-if="errors.phone">
                             <p class="mt-1.5 text-xs font-medium text-rose-500" x-text="errors.phone[0]"></p>
                         </template>

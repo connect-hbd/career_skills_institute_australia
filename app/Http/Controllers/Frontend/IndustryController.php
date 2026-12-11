@@ -48,8 +48,7 @@ class IndustryController extends Controller
         ->pluck('level')
         ->filter()
         ->unique()
-        ->values()
-        ;
+        ->values();
 // return $industry;
    return view('frontend.pages.industry.industries', [
         'industry' => $industry,

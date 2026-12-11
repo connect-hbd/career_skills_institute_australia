@@ -151,11 +151,11 @@
                             class="break-all text-sm font-bold text-brand-950 transition-colors hover:text-brand-600">
                             enrol@csia.edu.au
                         </a>
-                         <a href="tel:0485094999"
+                         <a href="tel: +61 485 094 999"
                             class="mt-1 inline-flex items-center gap-2 text-sm font-bold text-brand-600 transition-colors hover:text-brand-800">
 
                             <iconify-icon icon="lucide:phone" class="text-sm"></iconify-icon>
-                           0485094999
+                           +61 485 094 999
                         </a>
 
                     </div>
@@ -176,11 +176,11 @@
                             class="break-all text-sm font-bold text-brand-950 transition-colors hover:text-brand-600">
                             info@csia.edu.au
                         </a>
-                         <a href="tel:061431043500"
+                         <a href="tel: +61 431 043 500"
                             class="mt-1 inline-flex items-center gap-2 text-sm font-bold text-brand-600 transition-colors hover:text-brand-800">
 
                             <iconify-icon icon="lucide:phone" class="text-sm"></iconify-icon>
-                           061 431 043 500
+                           +61 431 043 500
                         </a>
                         
 
